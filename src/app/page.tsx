@@ -281,9 +281,9 @@ export default function HomePage() {
 
     return (
 
-        <main className="min-h-screen bg-gray-100 p-10">
+        <main className="min-h-screen bg-[#f5f7fb] p-10">
 
-            <h1 className="text-4xl font-bold mb-8">
+            <h1 className="text-5xl font-extrabold text-slate-800 mb-10 tracking-tight">
                 {message && (
 
                     <div className="mb-6 bg-green-100 text-green-700 px-4 py-3 rounded-xl">
@@ -304,20 +304,20 @@ export default function HomePage() {
             </h1>
 
 
-            <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+            <div className="bg-white rounded-3xl shadow-md hover:shadow-xl transition-all duration-300 p-8 border border-gray-100">
 
                 {products.map((product) => (
 
                     <div
                         key={product.id}
-                        className="bg-white rounded-3xl shadow-lg p-6 border border-gray-200 hover:shadow-2xl transition duration-300"
+                        className="border border-gray-200 rounded-2xl p-6 bg-slate-50 hover:bg-white transition"
                     >
 
-                        <h2 className="text-3xl font-bold mb-2 text-gray-800">
+                        <h2 className="text-4xl font-bold text-slate-800 mb-3">
                             {product.name}
                         </h2>
 
-                        <p className="text-xl mb-4 text-blue-600 font-semibold">
+                        <p className="text-2xl font-semibold text-blue-600 mb-6">
                             ₹ {product.price}
                         </p>
 
@@ -363,7 +363,7 @@ export default function HomePage() {
                                             inventory.availableStock <= 0 ||
                                             loading
                                         }
-                                        className={`mt-3 px-4 py-2 rounded-lg text-white ${
+                                        className={`mt-3 px-5 py-3 rounded-xl text-white bg-slate-900 hover:bg-slate-700 transition-all duration-200 shadow-sm ${
                                             inventory.availableStock <= 0
                                                 ? "bg-gray-400 cursor-not-allowed"
                                                 : "bg-black hover:bg-gray-800"
@@ -381,7 +381,7 @@ export default function HomePage() {
                                                 inventory.warehouseId
                                             )
                                         }
-                                        className="mt-2 bg-red-500 text-white px-4 py-2 rounded-lg ml-2"
+                                        className="mt-3 px-5 py-3 rounded-xl text-white bg-rose-500 hover:bg-rose-400 transition-all duration-200 shadow-sm"
                                     >
                                         Release
                                     </button>
@@ -391,7 +391,7 @@ export default function HomePage() {
                                                 inventory.warehouseId
                                             )
                                         }
-                                        className="mt-2 bg-green-600 text-white px-4 py-2 rounded-lg ml-2"
+                                        className="mt-3 px-5 py-3 rounded-xl text-white bg-emerald-500 hover:bg-emerald-400 transition-all duration-200 shadow-sm"
                                     >
                                         Purchase
                                     </button>
@@ -403,9 +403,9 @@ export default function HomePage() {
                 ))}
             </div>
 
-            <div className="mt-10">
+            <div className="bg-white rounded-2xl shadow-sm border border-gray-100 p-5 hover:shadow-md transition">
 
-                <h2 className="text-3xl font-bold mb-4">
+                <h2 className="inline-block px-4 py-1 rounded-full text-sm font-semibold bg-emerald-100 text-emerald-700">
                     Active Reservations
                 </h2>
 
